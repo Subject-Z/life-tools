@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-11-04",
+  "updatedAt": "2026-11-29",
   "games": [
-    {
-      "id": "azur-promilia",
-      "name": "蓝色星原：旅谣",
-      "nameEn": "Azur Promilia",
-      "betaDate": "2026-11-26",
-      "publisher": "蛮啾网络",
-      "genre": "开放世界捉宠RPG",
-      "engine": "待公布",
-      "officialUrl": "https://azurpromilia.manjuu.com/",
-      "eventUrl": "https://azurpromilia.manjuu.com/kibo-game?utm_campaign=OFAN&utm_source=CAMPAIGN",
-      "logo": "https://plat-cdn.manjuu.com/p3-SocialMedia/20240314-104900.png",
-      "cover": "https://plat-cdn.manjuu.com/platform/33c42214-f1f6-42a3-8e3a-ee4045bdfa74/P3OfficialWebsite/prod/_next/static/media/poster.4574dfbc.jpg",
-      "tagline": "星临者降临普罗米利亚大陆，与奇波一同写下星辰与旅途的歌谣。"
-    },
     {
       "id": "petit-planet",
       "name": "星布谷地",
@@ -59,8 +45,7 @@
     {
       "id": "yirenzhixia",
       "name": "异人之下",
-      "betaDate": null,
-      "dateNote": "定档 2026 年 12 月",
+      "betaDate": "2026-12-17",
       "publisher": "腾讯游戏",
       "genre": "3D格斗竞技",
       "engine": "待公布",
@@ -73,6 +58,7 @@
       "id": "renjian-yixiang",
       "name": "人间异想计划",
       "betaDate": null,
+      "dateNote": "已开启预注册，上线未定",
       "publisher": "腾讯游戏",
       "genre": "轻怪谈都市开放世界RPG",
       "engine": "Unreal Engine 5",
@@ -85,6 +71,7 @@
       "id": "honkai-nexus-anima",
       "name": "崩坏：因缘精灵",
       "betaDate": null,
+      "dateNote": "定档 2027 年春季",
       "publisher": "米哈游",
       "genre": "精灵养成策略",
       "engine": "待公布",
@@ -98,6 +85,7 @@
       "name": "望月",
       "nameEn": "Wangyue",
       "betaDate": null,
+      "dateNote": "定档 2026 年 Q4 首测",
       "publisher": "诗悦网络",
       "genre": "都市开放世界RPG",
       "engine": "待公布",
@@ -127,7 +115,7 @@
       "publisher": "米哈游",
       "genre": "开放世界ARPG",
       "engine": "Unreal Engine 5",
-      "officialUrl": "https://varsapura.city/",
+      "officialUrl": "https://x.com/Varsapura",
       "logo": "",
       "cover": "https://image.varsapura.city/images/scene/city-rain.jpg",
       "tagline": "永不停歇的雨落在一座异质都市，表象之下藏着另一种真相。"

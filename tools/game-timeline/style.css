@@ -680,25 +680,8 @@
   font-size: 0.72rem;
 }
 
-.timeline-note {
-  margin-top: 2rem;
-  text-align: right;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.66rem;
-  color: var(--text-muted);
-}
-
 .timeline-noscript {
   margin-top: 1rem;
-}
-
-.timeline-note a {
-  color: var(--text-secondary);
-  border-bottom: 1px solid var(--border-strong);
-}
-
-.timeline-note a:hover {
-  color: #8a6405;
 }
 
 /* ---------- Responsive ---------- */
@@ -878,10 +861,6 @@
 
   .game-meta {
     margin-top: 0.8rem;
-  }
-
-  .timeline-note {
-    text-align: left;
   }
 }
 
