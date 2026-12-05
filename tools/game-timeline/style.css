@@ -483,6 +483,15 @@
   color: var(--text-muted);
 }
 
+/* 有确切日期时的补充说明（如「首次技术性测试」），跟在日期下方 */
+.meta-note {
+  display: block;
+  margin-top: 0.05rem;
+  font-size: 0.72rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
 /* 卡片入口行：官网（显示域名）与公测活动并排，活动入口用实心色块突出 */
 .game-links {
   display: flex;

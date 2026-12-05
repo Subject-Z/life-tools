@@ -163,8 +163,10 @@ function renderLinks(game) {
 }
 
 function renderMeta(game) {
+  // 有确切日期时，dateNote 作为小字补充说明（例如「首次技术性测试」），
+  // 避免把测试日期直接当成公测日期读。
   const dateValue = game.date
-    ? formatFullDate(game.date)
+    ? `${formatFullDate(game.date)}${game.dateNote ? `<span class="meta-note">${escapeHtml(game.dateNote)}</span>` : ''}`
     : `<span class="meta-pending">${escapeHtml(game.dateNote || '暂未公布')}</span>`;
 
   return `
