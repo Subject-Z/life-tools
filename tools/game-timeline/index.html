@@ -2,33 +2,27 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/webp" href="../../images/favicon.webp">
   <title>游戏公测时间线 — 生活工具箱</title>
-  <meta name="description" content="把还没公测的联网游戏按公测时间排成一条时间轴，日期、厂商、类型一目了然，官网与公测活动入口就在卡片底部，再也不用到处找开测消息。">
+  <meta name="description" content="按时间轴追踪尚未公测的联网游戏，公测日期、厂商、类型一目了然，附官网与公测活动入口。">
   <link rel="stylesheet" href="../../styles/main.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="../../index.html"><span class="logo-dot"></span>生活工具箱</a>
+    <a class="nav-back" href="https://github.com/Subject-Z/life-tools" target="_blank" rel="noopener noreferrer">反馈与建议</a>
+  </div>
+</nav>
+
 <main class="page-main">
   <div class="container">
-    <div class="breadcrumb">
-      <a href="../../index.html">首页</a>
-      <span class="sep">/</span>
-      <span class="current">游戏公测时间线</span>
+    <div class="page-meta" id="heroMeta" aria-live="polite">
+      <span>数据更新中…</span>
     </div>
-
-    <header class="timeline-hero">
-      <div class="hero-top">
-        <div class="hero-eyebrow">Upcoming Beta Timeline</div>
-        <div class="hero-meta" id="heroMeta" aria-live="polite">
-          <span>数据更新中…</span>
-        </div>
-      </div>
-      <h1>游戏公测时间线</h1>
-      <p class="hero-sub">只收录还没公测的联网游戏。顺着时间轴往下看，每款游戏的公测日期一目了然；想预约或参加公测活动，点卡片底部的入口就行。</p>
-    </header>
 
     <div class="timeline-toolbar">
       <div class="filter-scroll" id="yearFilter" role="group" aria-label="按年份筛选"></div>
@@ -61,8 +55,7 @@
 </main>
 
 <footer>
-  <p>生活工具箱 &copy; 2026 — 简约实用的在线工具集合</p>
-  <p><a href="https://github.com/Subject-Z/life-tools" target="_blank" rel="noopener noreferrer">反馈与建议</a></p>
+  <p>生活工具箱 &copy; 2026</p>
 </footer>
 
 <script>

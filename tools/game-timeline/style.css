@@ -2,86 +2,24 @@
    游戏公测时间线
    ============================================================ */
 
-/* ---------- Hero ---------- */
-.timeline-hero {
-  padding: 0.3rem 0 1.25rem;
+/* ---------- 数据更新时间 ---------- */
+.page-meta {
+  margin: 0 0 0.75rem;
 }
 
-.hero-top {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.35rem 1rem;
-}
-
-.hero-eyebrow {
-  display: flex;
-  align-items: center;
-  gap: 0.7rem;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.64rem;
-  letter-spacing: 0.26em;
-  text-transform: uppercase;
-  color: var(--accent);
-}
-
-.hero-eyebrow::before {
-  content: '';
-  width: 34px;
-  height: 1px;
-  background: var(--accent);
-}
-
-.timeline-hero h1 {
-  margin: 0.55rem 0 0.4rem;
-  font-size: clamp(1.75rem, 3.6vw, 2.45rem);
-  line-height: 1.15;
-  letter-spacing: -0.04em;
-  background: linear-gradient(135deg, var(--text-primary) 0%, var(--text-primary) 55%, var(--accent) 100%);
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
-}
-
-.hero-sub {
-  max-width: 620px;
-  color: var(--text-secondary);
-  font-size: 0.84rem;
-  line-height: 1.7;
-}
-
-/* 页头仅保留数据更新时间，与 eyebrow 同一行右对齐 */
-.hero-meta {
-  display: inline-flex;
-  align-items: center;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.64rem;
-  letter-spacing: 0.02em;
-  line-height: 1.6;
-  color: var(--text-muted);
-  white-space: nowrap;
-}
-
-.hero-meta strong {
+.page-meta strong {
   color: var(--text-secondary);
   font-weight: 600;
 }
 
 /* ---------- Toolbar ---------- */
 .timeline-toolbar {
-  position: sticky;
-  top: 0;
-  z-index: 30;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
   margin-bottom: 1.5rem;
   padding: 0.8rem 0;
-  background: rgba(235, 230, 218, 0.9);
-  -webkit-backdrop-filter: blur(16px);
-  backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--border);
 }
 
@@ -754,33 +692,6 @@
 @media (max-width: 680px) {
   .timeline {
     --line-x: 58px;
-  }
-
-  .timeline-hero {
-    padding-top: 0.2rem;
-    padding-bottom: 1rem;
-  }
-
-  .hero-eyebrow {
-    font-size: 0.58rem;
-    letter-spacing: 0.2em;
-  }
-
-  .hero-eyebrow::before {
-    width: 22px;
-  }
-
-  .hero-meta {
-    font-size: 0.58rem;
-  }
-
-  .timeline-hero h1 {
-    font-size: clamp(1.6rem, 7vw, 2rem);
-  }
-
-  .hero-sub {
-    font-size: 0.78rem;
-    line-height: 1.65;
   }
 
   .timeline-toolbar {

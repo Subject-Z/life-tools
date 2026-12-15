@@ -1,19 +1,13 @@
 .bookshelf-view {
-  min-height: 400px;
+  min-height: 320px;
 }
 
 .bookshelf-header {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
   align-items: center;
-  margin-bottom: 1.5rem;
-}
-
-.bookshelf-title {
-  font-size: 1.4rem;
-  font-weight: 600;
-  color: var(--text-primary);
-  margin: 0;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
 }
 
 .bookshelf-actions {
@@ -143,7 +137,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 4rem 2rem;
+  padding: 3rem 2rem;
   color: var(--text-tertiary);
   text-align: center;
 }
@@ -668,12 +662,6 @@
 
   .sidebar:not(.hidden) {
     max-height: 250px;
-  }
-
-  .bookshelf-header {
-    flex-direction: column;
-    gap: 1rem;
-    align-items: flex-start;
   }
 
   .book-list {
